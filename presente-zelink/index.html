@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Pra você</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- coloque o mp3 em assets/ com este nome -->
+<audio id="music" src="assets/ocarina-of-time-theme.mp3" preload="auto"></audio>
+<button id="mute" class="mute" aria-label="Desligar música" aria-pressed="false">♪</button>
+
+<!-- PÁGINA 1 -->
+<main class="page" id="p1">
+  <div class="sparkles" data-color="#f2c14e"></div>
+  <div class="dialog">
+    <p id="t1" data-text="Olá, herói! A fogueira está acesa e há algo que eu preciso te mostrar."></p>
+    <button class="btn" id="open">Abrir<span class="blink" aria-hidden="true">▼</span></button>
+  </div>
+</main>
+
+<!-- PÁGINA 2 -->
+<section class="page off" id="p2" aria-live="polite">
+  <div class="sparkles" data-color="#c58be8"></div>
+  <figure class="frame"><img src="assets/arte.jpg" alt="Fanart de Zelda e Link"></figure>
+  <div class="dialog quote">
+    <p id="t2" data-text="Em outra vida, a gente já cruzou reinos para salvar o mundo."></p>
+    <p id="t3" data-text="Nessa, a gente se encontrou mais cedo."></p>
+    <div class="hearts" id="hearts" aria-hidden="true">♥ ♥ ♥</div>
+  </div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
